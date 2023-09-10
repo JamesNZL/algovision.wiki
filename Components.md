@@ -32,7 +32,20 @@
 
 ![LED Matrix](https://chicagodist.com/cdn/shop/products/1484-00_2048x.jpg?v=1594330893)
 
+### Part Numbers
+
+| Part Number            | awd |
+| ---------------------- | --- |
+| Supplier Link          |     |
+| Operating Voltage      |     |
+| Current Draw           |     |
+| Communication Protocol |     |
+| Data Lines             |     |
+| Cost                   |     |
+| Remarks                |     |
+
 ### Pros
+
 - Likely the simplest to implement in hardware/firmware (without external libraries)
 - Can easily understand/communicate how it works
 - Would have the prettiest RGB rainbow animations
@@ -50,6 +63,16 @@
 
 ![Dot Matrix Module](https://m.media-amazon.com/images/I/71qBLiOKTHL._AC_UF1000,1000_QL80_.jpg)
 
+| Part Number            | awd |
+| ---------------------- | --- |
+| Supplier Link          |     |
+| Operating Voltage      |     |
+| Current Draw           |     |
+| Communication Protocol |     |
+| Data Lines             |     |
+| Cost                   |     |
+| Remarks                |     |
+
 ### Pros
 
 - Can daisy chain together
@@ -64,7 +87,17 @@
 
 ## LCD Module
 
-![LCD Module](https://www.jaycar.co.nz/medias/sys_master/images/images/9944545165342/QP5520-dot-matrix-liquid-crystal-display-modules-alphanumeric-large-displayImageMain-515.jpg)
+![LCD Module](https://docs.arduino.cc/static/7a7f1f877f04d48236ab166814aab58f/0a47e/lcd_photo.png)
+
+| Part Number            | awd |
+| ---------------------- | --- |
+| Supplier Link          |     |
+| Operating Voltage      |     |
+| Current Draw           |     |
+| Communication Protocol |     |
+| Data Lines             |     |
+| Cost                   |     |
+| Remarks                |     |
 
 ### Pros
 
@@ -80,6 +113,16 @@
 
 ![OLED Module](https://m.media-amazon.com/images/I/71TyuPDzXVL.jpg)
 
+| Part Number            | awd |
+| ---------------------- | --- |
+| Supplier Link          |     |
+| Operating Voltage      |     |
+| Current Draw           |     |
+| Communication Protocol |     |
+| Data Lines             |     |
+| Cost                   |     |
+| Remarks                |     |
+
 ### Pros
 
 - Less power draw
@@ -94,8 +137,18 @@
 
 ## TFT Display
 
-![TFT Display Module](https://www.mouser.in/images/displaytechltd/lrg/DT022CTFT_SPL.jpg)
+![TFT Display Module](https://nl.mouser.com/images/marketingid/2020/img/188257339.png?v=070223.0420)
 
+| Part Number            | awd |
+| ---------------------- | --- |
+| Supplier Link          |     |
+| Operating Voltage      |     |
+| Current Draw           |     |
+| Communication Protocol |     |
+| Data Lines             |     |
+| Cost                   |     |
+| Remarks                |     |
+https://www.google.com/search?sca_esv=564062611&sxsrf=AB5stBhrVAe-ZPkdDOJhhh3ip1lqiHs85Q:1694307902282&q=tft+display+modules&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiE_J7l7J6BAxWJTWwGHQxNDBUQ0pQJegQICRAB&biw=1548&bih=1145&dpr=1.1#imgrc=D6KcvaiVJFwe1M
 ### Pros
 
 - Highest resolution?
