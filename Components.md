@@ -28,33 +28,35 @@
 	3. Communication/driving protocol (data lines required, uC peripherals needed); and
 	4. Cost.
 
-## Discrete LED Matrix
+## Part Number Selection
+
+### Discrete LED Matrix
 
 ![Discrete LED Matrix](https://cdn-blog.adafruit.com/uploads/2017/06/3484_iso_kit_ORIG.jpg)
 
-### Part Numbers
+#### Part Numbers
 
-#### RGBW, Non-Addressable
+##### RGBW, Non-Addressable
 
-| Part Number              | `CSPM1411RGBW-IC-6`                                                                                                | `IN-P55QSTGRGBW`                                                                                         | `QLSP08RGBW`                                                                                         | `IN-P55QDTRGBW`                                                                                        | `QBLP679-RGBCW`                                                                                            |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
-| Image                    | ![CSPM1411RGBW-IC-6](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5059/MFG_CSPM1411RGBW-IC-6.jpg) | ![IN-P55QSTGRGBW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3701/IN-P55QSTGRGBW.JPG) | ![QLSP08RGBW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3954/MFG_QLSP08RGBW.jpg) | ![IN-P55QDTRGBW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3794/IN-P55QDTRGBW.JPG) | ![QBLP679-RGBCW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4499/MFG_QBLP679-RGBXW.jpg) |
-| Supplier Link            | [DigiKey](https://www.digikey.com/en/products/detail/chromeled/CSPM1411RGBW-IC-6/17289300)                         | [DigiKey](https://www.digikey.com/en/products/detail/inolux/IN-P55QSTGRGBW/14555727)                     | [DigiKey](https://www.digikey.com/en/products/detail/quelighting-corp/QLSP08RGBW/15848755)           | [DigiKey](https://www.digikey.com/en/products/detail/inolux/IN-P55QDTRGBW/14555746)                    | [DigiKey](https://www.digikey.com/en/products/detail/qt-brightek-qtb/QBLP679-RGBCW/13278847)               |
-| Colour                   | RGBW                                                                                                               | RGBW                                                                                                     | RGBW                                                                                                 | RGBW                                                                                                   | RGBW                                                                                                       |
-| Lens                     | Clear                                                                                                              | Clear                                                                                                    | Clear                                                                                                | Clear                                                                                                  | Clear RGB, Diffused W                                                                                      |
-| Package/Dimensions       | $3.7\,\text{mm} \times 3.5\,\text{mm}$                                                                             | $5.4\,\text{mm} \times 5\,\text{mm} \times 1.1\,\text{mm}$                                               | $5\,\text{mm} \times 5\,\text{mm} \times 1.6\,\text{mm}$                                             | $5.5\,\text{mm} \times 5\,\text{mm} \times $1.65\,\text{mm}$                                           | $5\,\text{mm} \times 5\,\text{mm} \times 1.65\,\text{mm}$                                                  |
-| Absolute Maximum Voltage | $3.7 \sim 5.5\,\text{V}$                                                                                           | $3.6\,\text{V}$                                                                                          | $3.4\,\text{V}$                                                                                      | $3.6\,\text{V}$                                                                                        | $3.7\,\text{V}$                                                                                            |
-| Average Forward Current  | $45\,\text{mA}$                                                                                                    | $600\,\text{mA}$                                                                                         | $120\,\text{mA}$                                                                                     | $90\,\text{mA}$                                                                                        | $80\,\text{mA}$                                                                                            |
-| Frequency                | $800\,\text{kHz}$                                                                                                  | -                                                                                                        | -                                                                                                    | -                                                                                                      | -                                                                                                          |
-| Driving Method           | Serial, detailed in datasheet                                                                                      | Direct connection to A/K                                                                                 | Direct connection to A/K                                                                             | Direct connection to A/K                                                                               | Direct connection to A/K                                                                                   |
-| Data Lines               | 1 GPIO pin                                                                                                         | $\geq 3$ GPIO pins                                                                                       | $\geq 3$ GPIO pins                                                                                   | $\geq 3$ GPIO pins                                                                                     | $\geq 3$ GPIO pins                                                                                         |
-| Cost (for 256)           | USD$74.24                                                                                                          | USD$138.73                                                                                               | USD$55.60                                                                                            | USD$77.82                                                                                              | USD$81.05                                                                                                  |
-| Remarks                  |                                                                                                                    |                                                                                                          |                                                                                                      |                                                                                                        |                                                                                                            |
+| Part Number              | `IN-P55QSTGRGBW`                                                                                         | `QLSP08RGBW`                                                                                         | `IN-P55QDTRGBW`                                                                                        | `QBLP679-RGBCW`                                                                                            |
+| ------------------------ | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Image                    | ![IN-P55QSTGRGBW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3701/IN-P55QSTGRGBW.JPG) | ![QLSP08RGBW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3954/MFG_QLSP08RGBW.jpg) | ![IN-P55QDTRGBW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3794/IN-P55QDTRGBW.JPG) | ![QBLP679-RGBCW](https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4499/MFG_QBLP679-RGBXW.jpg) |
+| Supplier Link            | [DigiKey](https://www.digikey.com/en/products/detail/inolux/IN-P55QSTGRGBW/14555727)                     | [DigiKey](https://www.digikey.com/en/products/detail/quelighting-corp/QLSP08RGBW/15848755)           | [DigiKey](https://www.digikey.com/en/products/detail/inolux/IN-P55QDTRGBW/14555746)                    | [DigiKey](https://www.digikey.com/en/products/detail/qt-brightek-qtb/QBLP679-RGBCW/13278847)               |
+| Colour                   | RGBW                                                                                                     | RGBW                                                                                                 | RGBW                                                                                                   | RGBW                                                                                                       |
+| Lens                     | Clear                                                                                                    | Clear                                                                                                | Clear                                                                                                  | Clear RGB, Diffused W                                                                                      |
+| Package/Dimensions       | $5.4\,\text{mm} \times 5\,\text{mm} \times 1.1\,\text{mm}$                                               | $5\,\text{mm} \times 5\,\text{mm} \times 1.6\,\text{mm}$                                             | $5.5\,\text{mm} \times 5\,\text{mm} \times $1.65\,\text{mm}$                                           | $5\,\text{mm} \times 5\,\text{mm} \times 1.65\,\text{mm}$                                                  |
+| Absolute Maximum Voltage | $3.6\,\text{V}$                                                                                          | $3.4\,\text{V}$                                                                                      | $3.6\,\text{V}$                                                                                        | $3.7\,\text{V}$                                                                                            |
+| Average Forward Current  | $600\,\text{mA}$                                                                                         | $120\,\text{mA}$                                                                                     | $90\,\text{mA}$                                                                                        | $80\,\text{mA}$                                                                                            |
+| Frequency                | -                                                                                                        | -                                                                                                    | -                                                                                                      | -                                                                                                          |
+| Driving Method           | Direct connection to A/K                                                                                 | Direct connection to A/K                                                                             | Direct connection to A/K                                                                               | Direct connection to A/K                                                                                   |
+| Data Lines               | $\geq 3$ GPIO pins                                                                                       | $\geq 3$ GPIO pins                                                                                   | $\geq 3$ GPIO pins                                                                                     | $\geq 3$ GPIO pins                                                                                         |
+| Cost (for 256)           | USD$138.73                                                                                               | USD$55.60                                                                                            | USD$77.82                                                                                              | USD$81.05                                                                                                  |
+| Remarks                  |                                                                                                          |                                                                                                      |                                                                                                        |                                                                                                            |
 
 > [!success] Preferred Device
 > `IN-P55QDTRGBW` is looking the most desirable, `IN-P55QSTGRGBW` is too high power
 
-#### RGB, Non-Addressable
+##### RGB, Non-Addressable
 
 | Part Number              | `CLMVC-FKA-CL1D1L71BB7C3C3`                                                                                                       | `IN-S66TBTRGB`                                                                                      | `IN-P32TATRGB`                                                                                      | `150141M173100`                                                                                       | `IN-S128TATRGB`                                                                                       | `ASMB-LTB2-0A333`                                                                                                  | `ASMB-KTF0-0A306`                                                                                             | `LTST-C19HE1WT`                                                                                               | `ASMB-TTF0-0A20B`                                                                                         |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -96,7 +98,7 @@
 	- This would be very reasonable...
 	- With two drivers, I could scan through from Column 0 to Column 9 and Column 10 to Column 19, which I have seen detailed in the datasheets for the Adafruit matrices as providing a smoother visual appearance
 
-#### Addressable
+##### Addressable
 
 | Part Number             | `601000200`                                                                                       | `IN-PI15TAT5R5G5B`                                                                                           | `IN-PI20TBT5R5G5B`                                                                       | `IN-PI22TAT5R5G5B`                                                                                    | `T3A33BRG-H9C0002X1U1930`                                                                                     | `FZ2812-5050`                                                                                          | `IN-PI554FCH`                                                                                          | `IN-PI55QATPRPGPBPW-40`                                                                                   | `IN-PC55TBTRGB`                                                                                    | `LTST-E263CEGBK`                                                                                        | `19-C47/RSGHBHC-5V01/2T`                                                                                                  | `WS2812B-B/T`                                                                                                 | `DY-S1515065/RGBC/6805-5T`                                                                                                         | `SK6805-EC15`                                                                                                             | `SK6805-EC20`                                                                                                             |
 | ----------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -123,21 +125,23 @@
 > Also, it'd mean that the board is effectively just the uC + LEDs + power, without needing anything other ICs for the matrix... I kind of want something more involved.
 > I'll compare some more common anode/cathode RGB LEDs in the physical packages I'm after, and see if I can figure out a nice way to drive them all.
 
-| Part Number              | `NH-B1212RGBA-HF`                                                                                                                             | `NH-B1515RGBA-HF`                                                                                                                             | `NH-B2020RGBA-HF`                                                                                                                             | `RS-1515MBAM`                                                                                                                        | `MHPA2121URGBDT`                                                                                                |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
-| Image                    | ![NH-B1212RGBA-HF](https://assets.lcsc.com/images/lcsc/900x900/20230128_Foshan-NationStar-Optoelectronics-NH-B1212RGBA-HF_C2874114_front.jpg) | ![NH-B1515RGBA-HF](https://assets.lcsc.com/images/lcsc/900x900/20230128_Foshan-NationStar-Optoelectronics-NH-B1515RGBA-HF_C2874115_front.jpg) | ![NH-B2020RGBA-HF](https://assets.lcsc.com/images/lcsc/900x900/20230128_Foshan-NationStar-Optoelectronics-NH-B2020RGBA-HF_C2874116_front.jpg) | ![RS-1515MBAM](https://assets.lcsc.com/images/lcsc/900x900/20230104_Foshan-NationStar-Optoelectronics-RS-1515MBAM_C727906_front.jpg) | ![MHPA2121URGBDT](https://assets.lcsc.com/images/lcsc/900x900/20230118_MEIHUA-MHPA2121URGBDT_C404284_front.jpg) |
-| Supplier Link            | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B1212RGBA-HF_C2874114.html)         | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B1515RGBA-HF_C2874115.html)         | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B2020RGBA-HF_C2874116.html)         | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-RS-1515MBAM_C727906.html)     | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_MEIHUA-MHPA2121URGBDT_C404284.html)        |
-| Colour                   | RGB                                                                                                                                           | RGB                                                                                                                                           | RGB                                                                                                                                           | RGB                                                                                                                                  | RGB                                                                                                             |
-| Lens                     | Diffused square                                                                                                                               | Diffused square                                                                                                                               | Diffused circle                                                                                                                               | Diffused square                                                                                                                      | Diffused circle                                                                                                 |
-| Package/Dimensions       | $1.23\,\text{mm} \times 1.2\,\text{mm} \times 0.9\,\text{mm}$                                                                                 | $1.6\,\text{mm} \times 1.5\,\text{mm} \times 1\,\text{mm}$                                                                                    | $2.1\,\text{mm} \times 2.1\,\text{mm} \times 1\,\text{mm}$                                                                                    | $1.6\,\text{mm} \times 1.5\,\text{mm} \times 1\,\text{mm}$                                                                           | $2.1\,\text{mm} \times 2.1\,\text{mm} \times 1\,\text{mm}$                                                      |
-| Absolute Maximum Voltage | $3.2\,\text{V}$                                                                                                                               | $3.2\,\text{V}$                                                                                                                               | $3.2\,\text{V}$                                                                                                                               | $3.4\,\text{V}$                                                                                                                      | $3.1\,\text{V}$                                                                                                 |
-| Average Forward Current  | $60\,\text{mA}$                                                                                                                               | $60\,\text{mA}$                                                                                                                               | $60\,\text{mA}$                                                                                                                               | $50\,\text{mA}$                                                                                                                      | $65\,\text{mA}$                                                                                                 |
-| Configuration            | Common anode                                                                                                                                  | Common anode                                                                                                                                  | Common anode                                                                                                                                  | Common anode                                                                                                                         | Common anode                                                                                                    |
-| Data Lines               | $\geq 3$ GPIO pins                                                                                                                            | $\geq 3$ GPIO pins                                                                                                                            | $\geq 3$ GPIO pins                                                                                                                            | $\geq 3$ GPIO pins                                                                                                                   | $\geq 3$ GPIO pins                                                                                              |
-| Cost (for 256)           | USD2.44                                                                                                                                       | USD$1.98                                                                                                                                      | USD$1.98                                                                                                                                      | USD$4.47                                                                                                                             | USD$15.76                                                                                                       |
-| Remarks                  |                                                                                                                                               |                                                                                                                                               |                                                                                                                                               |                                                                                                                                      |                                                                                                                 |
+##### RGB, Non-Addressable (continued)
 
-### Pros
+| Part Number              | `NH-B1212RGBA-HF`                                                                                                                             | `NH-B1515RGBA-HF`                                                                                                                             | `NH-B2020RGBA-HF`                                                                                                                             | `RS-1515MBAM`                                                                                                                        | `MHPA2121URGBDT`                                                                                                | `ASCB-JTC2-0A308`                                                                               |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Image                    | ![NH-B1212RGBA-HF](https://assets.lcsc.com/images/lcsc/900x900/20230128_Foshan-NationStar-Optoelectronics-NH-B1212RGBA-HF_C2874114_front.jpg) | ![NH-B1515RGBA-HF](https://assets.lcsc.com/images/lcsc/900x900/20230128_Foshan-NationStar-Optoelectronics-NH-B1515RGBA-HF_C2874115_front.jpg) | ![NH-B2020RGBA-HF](https://assets.lcsc.com/images/lcsc/900x900/20230128_Foshan-NationStar-Optoelectronics-NH-B2020RGBA-HF_C2874116_front.jpg) | ![RS-1515MBAM](https://assets.lcsc.com/images/lcsc/900x900/20230104_Foshan-NationStar-Optoelectronics-RS-1515MBAM_C727906_front.jpg) | ![MHPA2121URGBDT](https://assets.lcsc.com/images/lcsc/900x900/20230118_MEIHUA-MHPA2121URGBDT_C404284_front.jpg) | ![ASCB-JTC2-0A308](https://nz.mouser.com/images/broadcomcorporation/sm/ascb-jtc2-0a308_SPL.jpg) |
+| Supplier Link            | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B1212RGBA-HF_C2874114.html)         | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B1515RGBA-HF_C2874115.html)         | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B2020RGBA-HF_C2874116.html)         | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-RS-1515MBAM_C727906.html)     | [LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_MEIHUA-MHPA2121URGBDT_C404284.html)        | [DigiKey](https://www.digikey.com/en/products/detail/broadcom-limited/ASCB-JTC2-0A308/15181480) |
+| Colour                   | RGB                                                                                                                                           | RGB                                                                                                                                           | RGB                                                                                                                                           | RGB                                                                                                                                  | RGB                                                                                                             | RGB                                                                                             |
+| Lens                     | Diffused square                                                                                                                               | Diffused square                                                                                                                               | Diffused circle                                                                                                                               | Diffused square                                                                                                                      | Diffused circle                                                                                                 | Diffused square                                                                                 |
+| Package/Dimensions       | $1.23\,\text{mm} \times 1.2\,\text{mm} \times 0.9\,\text{mm}$                                                                                 | $1.6\,\text{mm} \times 1.5\,\text{mm} \times 1\,\text{mm}$                                                                                    | $2.1\,\text{mm} \times 2.1\,\text{mm} \times 1\,\text{mm}$                                                                                    | $1.6\,\text{mm} \times 1.5\,\text{mm} \times 1\,\text{mm}$                                                                           | $2.1\,\text{mm} \times 2.1\,\text{mm} \times 1\,\text{mm}$                                                      | $1.6\,\text{mm} \times 1.5\,\text{mm} \times 1\,\text{mm}$                                      |
+| Absolute Maximum Voltage | $3.2\,\text{V}$                                                                                                                               | $3.2\,\text{V}$                                                                                                                               | $3.2\,\text{V}$                                                                                                                               | $3.4\,\text{V}$                                                                                                                      | $3.1\,\text{V}$                                                                                                 | $3.1\,\text{V}$                                                                                 |
+| Average Forward Current  | $60\,\text{mA}$                                                                                                                               | $60\,\text{mA}$                                                                                                                               | $60\,\text{mA}$                                                                                                                               | $50\,\text{mA}$                                                                                                                      | $65\,\text{mA}$                                                                                                 | $46\,\text{mA}$                                                                                 |
+| Configuration            | Common anode                                                                                                                                  | Common anode                                                                                                                                  | Common anode                                                                                                                                  | Common anode                                                                                                                         | Common anode                                                                                                    | Common anode                                                                                    |
+| Data Lines               | $\geq 3$ GPIO pins                                                                                                                            | $\geq 3$ GPIO pins                                                                                                                            | $\geq 3$ GPIO pins                                                                                                                            | $\geq 3$ GPIO pins                                                                                                                   | $\geq 3$ GPIO pins                                                                                              | $\geq 3$ GPIO pins                                                                              |
+| Cost (for 256)           | USD2.44                                                                                                                                       | USD$1.98                                                                                                                                      | USD$1.98                                                                                                                                      | USD$4.47                                                                                                                             | USD$15.76                                                                                                       | USD$71.71                                                                                       |
+| Remarks                  |                                                                                                                                               |                                                                                                                                               |                                                                                                                                               |                                                                                                                                      |                                                                                                                 |                                                                                                 |
+
+#### Pros
 
 - Likely the simplest to implement in hardware/firmware (without external libraries)
 - Can easily understand/communicate how it works
@@ -145,14 +149,14 @@
 - Largest physical size
 - Can implement from scratch myself, without needing to buy a module
 
-### Cons
+#### Cons
 - Lots of individual LEDs for a medium-large matrix...
 - Cost?
 - Power draw—unsure of how power-hungry the other options are, but I expect this to be more power-hungry than a off-the-shelf display module
 - Far inferior pixel density/resolution
 - Heat dissipation—may require me to produce my *own* LED matrix module on an aluminium board—at which point I might want to just buy a commercial product?
 
-## LED Matrix Module/Panel
+### LED Matrix Module/Panel
 
 ![LED Matrix Panel](https://chicagodist.com/cdn/shop/products/1484-00_2048x.jpg?v=1594330893)
 
@@ -170,15 +174,15 @@
 | Cost              | USD$24.95                                                         | USD$29.95                                                         |
 | Remarks           |                                                                   |                                                                   |
 
-### Pros
+#### Pros
 
 - Primarily the same as that for a custom-built LED matrix with discrete LEDs
 - Probably cheaper than building it myself
 
-### Cons
+#### Cons
 - Don't get to do the design/layout myself
 
-## Dot Matrix Module
+### Dot Matrix Module
 
 ![Dot Matrix Module](https://m.media-amazon.com/images/I/71qBLiOKTHL._AC_UF1000,1000_QL80_.jpg)
 
@@ -196,61 +200,86 @@
 | Cost              | USD$26.85                                                                                    |
 | Remarks           | No datasheet                                                                                 |
 
-### Pros
+#### Pros
 
 - Can daisy chain together
 - Is a developed module—less need for heat considerations etc
 - No need to implement own driver circuitry
 
-### Cons
+#### Cons
 
 - Effectively the same as buying a standard LED matrix
 - Larger physical footprint
 - Likely more expensive than buying the LEDs myself
 
-## LCD Module
+### LCD Module
 
 ![LCD Module](https://docs.arduino.cc/static/7a7f1f877f04d48236ab166814aab58f/0a47e/lcd_photo.png)
 
-### Pros
+#### Pros
 
 - Cheap
 
-### Cons
+#### Cons
 
 - Can only easily display letters
 - Must fit to each segment—would not work for the maze/logo
 - Single colour
 
-## OLED Module
+### OLED Module
 
 ![OLED Module](https://m.media-amazon.com/images/I/71TyuPDzXVL.jpg)
 
-### Pros
+#### Pros
 
 - Less power draw
 - Lighter, thinner
 - Higher resolution/pixel density
 
-### Cons
+#### Cons
 
 - Small—hard to read
 - Can get expensive for larger screens/higher resolutions
 - Doesn't look very good, in my opinion
 
-## TFT Display
+### TFT Display
 
 ![TFT Display Module](https://nl.mouser.com/images/marketingid/2020/img/188257339.png)
 
-### Pros
+#### Pros
 
 - Highest resolution?
 - Easier to get in larger sizes than OLED modules
 - More cost effective
 
-### Cons
+#### Cons
 
 - Scope creep?
 - Small physical size
 - Not as 'interesting' as an LED matrix?
 - Requires a backlight—higher power draw
+
+## Layout Design
+
+> [!todo] Requirements
+> - [ ] Minimum resolution of $20\times 15$
+
+### Selected Devices
+
+#### Addressable LEDs
+
+If I choose to go with addressable LEDs, I would select the [`WS2812B-B/T`](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Worldsemi-WS2812B-B-T_C2761795.html) for price and solderability.
+
+#### Non-Addressable LEDs
+
+If I choose to go with non-addressable LEDs, I would select:
+1. [`RS-1515MBAM`](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-RS-1515MBAM_C727906.html), for price, lens, and forward current.
+2. [`NH-B1515RGBA-HF`](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Foshan-NationStar-Optoelectronics-NH-B1515RGBA-HF_C2874115.html) as it is pin compatible.
+3. [`ASCB-JTC2-0A308`](https://www.digikey.com/en/products/detail/broadcom-limited/ASCB-JTC2-0A308/15181480) as it is pin compatible.
+4. [CLMVC-FKA-CL1D1L71BB7C3C3](https://www.digikey.com/en/products/detail/creeled-inc/CLMVC-FKA-CL1D1L71BB7C3C3/4794065).
+
+- Assuming I select the $1.6\,\text{mm}\times 1.5\,\text{mm}$ devices and a pin pitch of $3\,\text{mm}$, this produces a $24\times 16=384$ matrix that looks like the following:
+	1. ![[1615-3mm-logo.png]]
+	2. ![[1615-3mm-odd.png]]
+	3. ![[1615-3mm-even.png]]
+
