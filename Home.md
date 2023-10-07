@@ -1,5 +1,3 @@
-#5e5ce6/projects 
-
 # algovision
 
 <div align="center">
@@ -8,19 +6,8 @@
 
 A self-driven project to design an algorithm visualisation tool with a union of hardware and firmware.
 
-> [!IMPORTANT]  
-> This directory mirrors the files within my Obsidian vault.  
-> Not all Markdown is supported by the `GitHub Flavoured Markdown Spec`, and thusly may not render correctly.
+## Documentation
 
-## Software Used
+⚠️ **The docs have moved!**  
 
-| Package            | Used for                                          |
-| ------------------ | ------------------------------------------------- |
-| Obsidian           | The scratch pad for documentation and design.     |
-| Concepts           | The rough sketches and ideation.                  |
-| Visual Studio Code | The text editing and firmware development.        |
-| LTspice            | The hardware simulation and verification.         |
-| Altium Designer    | The schematic capture and PCB artwork.            |
-| SOLIDWORKS         | The 3D models of components.                      |
-| Figma              | The iterative matrix mockups and topology design. |
-| Adobe Illustrator  | The algovision logo.                              |
+The documentation has moved to a [GitHub Pages deployment](https://docs.jamesnzl.xyz/algovision/) with full Obsidian markdown rendering.
