@@ -10,4 +10,4 @@ A self-driven project to design an algorithm visualisation tool with a union of 
 
 ⚠️ **The docs have moved!**  
 
-The documentation has moved to a [GitHub Pages deployment](https://docs.jamesnzl.xyz/algovision/) with full Obsidian markdown rendering.
+The documentation has moved to a [GitHub Pages deployment](https://docs.jamesnzl.xyz/algovision/) with full Obsidian-like Markdown rendering.
